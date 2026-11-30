@@ -7,7 +7,7 @@
 | Supplied item | Source | Intended GitHub storage | Remote verification |
 |---|---|---|---|
 | `script` | User-provided Google Drive folder | Git history, preserving original content/name | Pending transfer |
-| `At_Nombor_Ghor_Ultra_Detailed_Storyboard.md` | User-provided Google Drive folder | Git history, preserving original content/name | Pending transfer |
+| `At_Nombor_Ghor_Ultra_Detailed_Storyboard.md` | User-provided attachment (also listed in Drive) | `source/At_Nombor_Ghor_Ultra_Detailed_Storyboard.md` in Git history, preserving original content/name; SHA-256 `3b31054fa05a7147c292f41ec1e063da5b73b3c3113dcac0903c66e878809915` | Push pending |
 | `Narration.wav` (49,859,564 bytes) | User-provided Google Drive folder | Git LFS or a supported Release/storage route after checking limits; do not split into arbitrary Git blobs | Pending transfer and checksum |
 | Initial project brief/status | This repository | Git history | Pending initial commit verification |
 | Final MP4 | Remote GitHub Actions render | GitHub Release asset when supported; Actions artifact for review | Not produced |
